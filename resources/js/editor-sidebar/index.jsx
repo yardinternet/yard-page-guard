@@ -1,7 +1,6 @@
 /**
  * WordPress dependencies
  */
-import { __experimentalDivider as Divider } from '@wordpress/components';
 import {
 	PluginSidebar,
 	PluginSidebarMoreMenuItem,
@@ -62,11 +61,11 @@ const SidebarBody = () => {
 
 			{ hasOwner && (
 				<>
-					<Divider margin={ 4 } />
+					<hr />
 					<ReviewDateSection />
-					<Divider margin={ 4 } />
+					<hr />
 					<ReminderPeriodSection />
-					<Divider margin={ 4 } />
+					<hr />
 					<StatusSection />
 				</>
 			) }

@@ -2,7 +2,6 @@ import config from '@yardinternet/eslint-config';
 import { globalIgnores } from 'eslint/config';
 
 const allowedExperimentalComponents = [
-	'__experimentalDivider',
 	'__experimentalHStack',
 	'__experimentalHeading',
 	'__experimentalNumberControl',
