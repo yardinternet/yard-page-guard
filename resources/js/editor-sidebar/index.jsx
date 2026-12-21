@@ -4,7 +4,6 @@
 import {
 	PluginSidebar,
 	PluginSidebarMoreMenuItem,
-	PluginDocumentSettingPanel,
 	PluginPostStatusInfo,
 } from '@wordpress/editor';
 import { registerPlugin } from '@wordpress/plugins';
@@ -41,9 +40,6 @@ const EditorSidebar = () => {
 			>
 				<SidebarBody />
 			</PluginSidebar>
-			<PluginDocumentSettingPanel title={ title }>
-				<SidebarToggleButton />
-			</PluginDocumentSettingPanel>
 			<PluginPostStatusInfo>
 				<SidebarToggleButton />
 			</PluginPostStatusInfo>
