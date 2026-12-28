@@ -102,27 +102,18 @@ class Meta
 					],
 				],
 			],
+			// The editor sends all REST meta back on save, which would undo ReviewItem::resetSentEmails().
 			self::REVIEW_MAIL_SENT_DATE => [
 				'type' => 'string',
 				'default' => '',
 				'sanitize_callback' => [$this, 'sanitizeDate'],
-				'show_in_rest' => [
-					'schema' => [
-						'type' => 'string',
-						'pattern' => self::DATE_PATTERN,
-					],
-				],
+				'show_in_rest' => false,
 			],
 			self::REMINDER_MAIL_SENT_DATE => [
 				'type' => 'string',
 				'default' => '',
 				'sanitize_callback' => [$this, 'sanitizeDate'],
-				'show_in_rest' => [
-					'schema' => [
-						'type' => 'string',
-						'pattern' => self::DATE_PATTERN,
-					],
-				],
+				'show_in_rest' => false,
 			],
 		];
 
